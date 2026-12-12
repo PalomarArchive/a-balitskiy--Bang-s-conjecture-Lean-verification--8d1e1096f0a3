@@ -87,6 +87,8 @@ jobs:
       - uses: leanprover/lean-action@38fbc41a8c28c4cbaec22d7f7de508ec2e7c0dd9
         with:
           build: true
+      - name: Check the indexed-union statement and print axiom dependencies
+        run: lake env lean Audit.lean
 
   docs:
     name: Build API documentation
@@ -107,7 +109,7 @@ jobs:
           MATHLIB_NO_CACHE_ON_UPDATE: "1"
           DISABLE_EQUATIONS: "1"
           DOCGEN_SRC: github
-        run: lake build PalomarTemplate:docs
+        run: lake build BangByIntegration:docs
       - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
         with:
           name: api-documentation

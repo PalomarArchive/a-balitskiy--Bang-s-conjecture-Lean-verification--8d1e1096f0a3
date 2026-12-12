@@ -1,0 +1,83 @@
+Bang’s affine plank conjecture by integration
+Local verification on 12 December 2026
+
+Lean (version 4.35.0-rc2, arm64-apple-darwin24.6.0, commit 11acb17ec6b07a8f9e9173e6845197929540936b, Release)
+Mathlib 065356127b1dc0016f66b7283ce0ce2c4055aa55
+PalomarTemplate 2891de4c48955af824969a263d31b25e7a9a1406
+PalomarSubmission e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+formalization.yaml schema 99c678e569c7c4c0772db297c5ddd5e4c9b6322e
+
+All 9 root Git dependency revisions and all 14 documentation project
+Git dependency revisions matched their committed manifests.
+
+The root project built successfully. Challenge.lean contains the single
+intentional placeholder. The solution and its dependencies in this project
+contain none. All five Lean files use the module system.
+
+Lines   Bytes  File
+   36    1228  Audit.lean
+ 2257   98436  BangByIntegration/Proof.lean
+   10     204  BangByIntegration.lean
+   27     919  Challenge.lean
+   25     800  Solution.lean
+
+Statement and proof
+The two declarations of Bang.affinePlank have identical explicit statements.
+The challenge imports Mathlib alone. Comparator compared the exported
+declarations and checked the proof with the bundled kernels. Both exports
+were generated using leanexport and PalomarSubmission's target list for
+comparator.json. The external kernels were registered in a temporary
+configuration in the same way as scripts/verify-comparator.sh.
+
+This was a local macOS comparison using prebuilt exports without Linux
+Bubblewrap. The tool's sandbox warning below applies to this run.
+Independent registry verification and the full Linux CI workflow remain
+outstanding. The documentation project was resolved without generating HTML.
+
+Comparator output, exit status 0
+WARNING: Sandbox disabled, this run is not trustworthy.
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 41997 declarations (--verified)
+con-ron kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+
+Local Lean replay, exit status 0
+replaying Audit
+replaying Solution
+replaying BangByIntegration
+replaying BangByIntegration.Proof
+
+Audit.lean, exit status 0
+'Bang.mass_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bang.proposition3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bang.line_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bang.axis_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bang.Lines.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bang.Lines.right_array' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bang.quantitative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bang.affinePlank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'checkPlankCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+The template's metadata validator and its 16 tests passed. The v0.4 JSON
+schema, Palomar's metadata and Comparator configuration loaders, and its
+source scanner accepted the submitted project files. The root LICENSE
+matches the template's Apache-2.0 file byte for byte. The suggested LaTeX
+fragment compiled in an article document with pdfLaTeX.
+
+SHA-256 of the principal inputs
+5d5f23ac72d0f9f218f42f8cd4afb41dd6bb82f7453d5ae06da2911b069926b9  Audit.lean
+910cb0fc94ec575a4637230f4ca299900bd60a3ef4faf0102e708e24a4189715  BangByIntegration/Proof.lean
+77ba362cd39f3e1690f892728eb5be3456351db6bd4781a9e696fb6588cf91ab  BangByIntegration.lean
+f092a87350a9ef7b9a52b4a241ee3c59101149f3583ae2223e004b205afb1c48  Challenge.lean
+7e9d851b3f660e50c544235b2c4cb7fefaad3e3e04a81fc4a8d5daf1904b6f35  Solution.lean
+aea8d936e68541049e1d6ce6199a888ef7500bc8de6682a1b1bfff758f6ec927  lake-manifest.json
+3eef744fcd15d314eb58a6f33008d7a13bb7b1172a2e592d7556d7945aa5ea8a  lakefile.toml
+8dc8d6f560141069d9073e370611716ef77ada0da8ffa37e2149f44b2e63ac7a  lean-toolchain
+04197dfb81a37f21d857e660367eb85c7a402c93813b6c7d40c5d2e0acc69e76  comparator.json
+80375b62619439874f6416775d856d32f8af9316daff751159a0a8db303008c0  formalization.yaml
+82866b37106f4f778af4627d605ed725947d019844e65c9d8723ea9f2d4da720  Hexagon-note.tex
