@@ -1,4 +1,4 @@
-# Bang’s affine plank conjecture by integration
+# Bang’s conjecture is true
 
 **Contributors** · Alexey Balitskiy and Dmitry Krachun
 
