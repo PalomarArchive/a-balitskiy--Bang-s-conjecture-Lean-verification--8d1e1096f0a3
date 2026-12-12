@@ -4,6 +4,17 @@
 
 For every finite cover of a real convex body by closed planks, the sum of the relative widths of the planks is at least one. Each relative width uses the width of the body in the direction of that plank. The result allows coincident endpoints and arbitrary finite dimension.
 
+## The conjecture and what was known
+
+Bang (Proc. Amer. Math. Soc. 2 (1951), 990–993) proved Tarski's plank conjecture and asked whether the sum of the widths of the planks, each measured relative to the width of the body in the same direction, is at least one. This is the affine plank conjecture. `Challenge.lean` states it in the standard form: a compact convex set with nonempty interior in R^d,
+finitely many closed planks {l_i ≤ f_i ≤ u_i} with f_i a nonconstant affine functional, and relative width (u_i − l_i) / (sup_K f_i − inf_K f_i).
+
+Previously known cases: centrally symmetric bodies (Ball, Invent. Math. 104 (1991)); three planks in the plane (Hunter, Proc. Amer. Math. Soc. 117 (1993)); planks with two normal directions (Akopyan, Karasev and Petrov 2019). We found no proof of the general case in the literature as of December 2026.
+
+## Limits of this record
+
+The informal proof is in a manuscript dated 12 December 2026 that has not been refereed or made public. Lean checks the proof of the formal statement. Whether that statement matches the conjecture was assessed by AI agents only.
+
 ## Reading the theorem
 
 Start with [Challenge.lean](Challenge.lean). It states `Bang.affinePlank` directly in terms of affine maps on $\mathbb R^d$. Given a convex body $K$, a plank defined by $l_i \le f_i(x) \le u_i$ contributes
